@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { useLanguage } from "../i18n/LanguageContext";
+import { contactInfo } from "../contactInfo";
 
 const CheckIcon = () => (
   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" className="flex-shrink-0">
@@ -128,7 +129,7 @@ export default function Hero() {
               </div>
             </div>
 
-            <a href="tel:+17863045882"
+            <a href={contactInfo.phoneHref}
               className="glass rounded-2xl px-6 py-4 flex items-center gap-4 hover:bg-white/20 transition-colors duration-200 cursor-pointer"
             >
               <div className="w-11 h-11 rounded-full bg-green-500 flex items-center justify-center animate-pulse-glow">
@@ -138,15 +139,15 @@ export default function Hero() {
               </div>
               <div>
                 <p className="text-white/70 text-xs">{t.hero.phone_label}</p>
-                <p className="text-white font-bold text-base">1(786) 304-5882</p>
+                <p className="text-white font-bold text-base">{contactInfo.phoneDisplay}</p>
               </div>
             </a>
           </div>
         </div>
       </div>
 
-      <div className="absolute bottom-0 left-0 right-0">
-        <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full">
+      <div className="absolute -bottom-px left-0 right-0 leading-none">
+        <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" className="block w-full translate-y-px">
           <path d="M0 80L60 72C120 64 240 48 360 44C480 40 600 48 720 52C840 56 960 56 1080 48C1200 40 1320 24 1380 16L1440 8V80H0Z" fill="white" />
         </svg>
       </div>

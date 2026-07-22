@@ -10,14 +10,14 @@ const en: Dictionary = {
   },
 
   hero: {
-    badge: "Available in Miami and metro area",
-    title1: "Moving",
-    title2: "made easy",
+    badge: "Local moving across Miami and nearby areas",
+    title1: "Your move,",
+    title2: "made simple",
     subtitle:
-      "Your home deserves the best care. We handle everything — from packing to installation — so you can focus on enjoying your new space.",
+      "We plan, protect, and move your belongings with care so you can enjoy your new space from day one.",
     features: [
       "Full moving service",
-      "Professional, certified staff",
+      "Careful, punctual moving crew",
       "Competitive, transparent pricing",
       "Transport and materials included",
     ],
@@ -29,7 +29,7 @@ const en: Dictionary = {
         { value: "500+", label: "Moves completed" },
         { value: "5★", label: "Average rating" },
         { value: "8h", label: "Average time" },
-        { value: "100%", label: "Satisfied clients" },
+        { value: "24h", label: "Quote response time" },
       ],
       trust: "+500 families trust us",
       trust_bold: "+500 families",
@@ -39,8 +39,8 @@ const en: Dictionary = {
 
   services: {
     label: "Our services",
-    title: "The reliable partner you need to plan, organize, and move your home",
-    subtitle: "With complete peace of mind, from planning to the last piece of furniture.",
+    title: "Everything you need for a well-organized move",
+    subtitle: "Flexible options for apartments, homes, and local relocations.",
     cards: {
       full: {
         tag: "Most popular",
@@ -78,7 +78,7 @@ const en: Dictionary = {
         number: "01",
         title: "Request your quote",
         description:
-          "Contact us by phone, WhatsApp, or our form. We reply within 24 hours with an exact, no-surprise price.",
+          "Contact us by phone, WhatsApp, or our form. We review the details and send a clear quote within 24 hours.",
       },
       {
         number: "02",
@@ -194,7 +194,7 @@ const en: Dictionary = {
       {
         question: "How do I get a quote for my move?",
         answer:
-          "It's simple. You can call us at 1(786) 304-5882, send us a WhatsApp message, or fill out the contact form. We'll reply within 24 hours with an exact price and no hidden fees.",
+          "Call us, message us on WhatsApp, or complete the form. We review the size, distance, and services required, then send a clear quote within 24 hours.",
       },
       {
         question: "Do you offer packing services?",
@@ -253,7 +253,7 @@ const en: Dictionary = {
         location: "Coral Gables, Miami",
         initials: "AL",
         rating: 5,
-        text: "Communication was flawless from the first contact. They gave me an exact price and stuck to it. The guys are fast, careful, and very friendly. I'll definitely call them for my next move.",
+        text: "Communication was excellent from the first contact. They explained the price clearly and honored the quote. The crew was fast, careful, and friendly. I'll definitely call them for my next move.",
       },
       {
         name: "Pedro González",
@@ -269,17 +269,17 @@ const en: Dictionary = {
     label: "Contact us",
     banner_title: "Ready to move?",
     banner_subtitle:
-      "Let's talk. We'll give you an exact quote with no commitment and coordinate everything for a perfect move.",
+      "Tell us what you need. We'll prepare a clear quote and coordinate every detail of your move.",
     section_title: "We're here to help",
     section_subtitle:
       "Our team is available Monday to Saturday, 8am to 7pm. We'll reply to your message within 24 hours.",
     info: {
       phone_label: "Phone",
-      phone_value: "1(786) 304-5882",
+      phone_value: "+1 (305) 555-0148",
       whatsapp_label: "WhatsApp",
       whatsapp_value: "Send a message",
       address_label: "Address",
-      address_value: "142 NW 37th Street, Miami 33127",
+      address_value: "Miami, FL — By appointment",
     },
     form: {
       title: "Request your free quote",
@@ -301,14 +301,14 @@ const en: Dictionary = {
       message_placeholder:
         "Tell us about your move: origin and destination address, approximate date, number of rooms...",
       submit: "Send request",
-      disclaimer: "We'll reply within 24 hours. No spam, no commitment.",
+      disclaimer: "Demo form: no information is transmitted or stored.",
     },
   },
 
   cta: {
     title: "Ready to get started?",
     subtitle:
-      "Join the 500+ families in Miami who have already trusted Valvic for their move. Free quote, no commitment.",
+      "Plan your next move with a responsive crew, flexible options, and a clear quote—free and with no obligation.",
     see_services: "See services",
     free_quote: "Free quote →",
   },

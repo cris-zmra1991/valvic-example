@@ -1,6 +1,6 @@
 const es = {
   nav: {
-    home: "Home",
+    home: "Inicio",
     services: "Servicios",
     pricing: "Precios",
     contact: "Contacto",
@@ -8,14 +8,14 @@ const es = {
   },
 
   hero: {
-    badge: "Disponible en Miami y área metropolitana",
-    title1: "Mudarse",
-    title2: "es sencillo",
+    badge: "Mudanzas locales en Miami y alrededores",
+    title1: "Tu mudanza,",
+    title2: "sin complicaciones",
     subtitle:
-      "Tu hogar merece el mejor trato. Nos encargamos de todo — desde el embalaje hasta la instalación — para que solo te preocupes por estrenar tu nuevo espacio.",
+      "Planificamos, protegemos y trasladamos tus pertenencias con cuidado para que disfrutes tu nuevo espacio desde el primer día.",
     features: [
       "Servicio de mudanza completa",
-      "Personal profesional y certificado",
+      "Equipo puntual y cuidadoso",
       "Precios competitivos y transparentes",
       "Soluciones de transporte y materiales",
     ],
@@ -27,7 +27,7 @@ const es = {
         { value: "500+", label: "Mudanzas realizadas" },
         { value: "5★", label: "Valoración promedio" },
         { value: "8h", label: "Tiempo promedio" },
-        { value: "100%", label: "Clientes satisfechos" },
+        { value: "24h", label: "Respuesta a solicitudes" },
       ],
       trust: "+500 familias confían en nosotros",
       trust_bold: "+500 familias",
@@ -37,8 +37,8 @@ const es = {
 
   services: {
     label: "Nuestros servicios",
-    title: "El socio responsable que necesitas para tu mudanza",
-    subtitle: "Con toda tranquilidad, desde la planificación hasta el último mueble instalado.",
+    title: "Todo lo que necesitas para una mudanza bien organizada",
+    subtitle: "Opciones flexibles para apartamentos, casas y traslados locales.",
     cards: {
       full: {
         tag: "Más popular",
@@ -76,7 +76,7 @@ const es = {
         number: "01",
         title: "Solicita tu cotización",
         description:
-          "Contáctanos por teléfono, WhatsApp o formulario. Te respondemos en menos de 24 horas con un precio exacto y sin sorpresas.",
+          "Contáctanos por teléfono, WhatsApp o formulario. Revisamos los detalles y te enviamos una cotización clara en menos de 24 horas.",
       },
       {
         number: "02",
@@ -192,7 +192,7 @@ const es = {
       {
         question: "¿Cómo obtengo una cotización para mi mudanza?",
         answer:
-          "Es muy sencillo. Puedes llamarnos al 1(786) 304-5882, enviarnos un WhatsApp o completar el formulario de contacto. Te respondemos en menos de 24 horas con un precio exacto, sin cobros ocultos.",
+          "Puedes llamarnos, escribirnos por WhatsApp o completar el formulario. Revisaremos el tamaño, la distancia y los servicios necesarios para enviarte una cotización clara en menos de 24 horas.",
       },
       {
         question: "¿Ofrecen servicios de packing o embalaje?",
@@ -251,7 +251,7 @@ const es = {
         location: "Coral Gables, Miami",
         initials: "AL",
         rating: 5,
-        text: "La comunicación fue impecable desde el primer contacto. Me dieron un precio exacto y lo respetaron. Los chicos son rápidos, cuidadosos y muy amables. Sin duda los llamaré para mi próxima mudanza.",
+        text: "La comunicación fue impecable desde el primer contacto. Me explicaron claramente el precio y respetaron la cotización. El equipo fue rápido, cuidadoso y muy amable. Sin duda los llamaré para mi próxima mudanza.",
       },
       {
         name: "Pedro González",
@@ -267,17 +267,17 @@ const es = {
     label: "Contáctanos",
     banner_title: "¿Listo para mudarte?",
     banner_subtitle:
-      "Hablemos. Te damos una cotización exacta sin compromiso y coordinamos todo para que tu mudanza sea perfecta.",
+      "Cuéntanos qué necesitas. Prepararemos una cotización clara y coordinaremos cada detalle de tu mudanza.",
     section_title: "Estamos aquí para ayudarte",
     section_subtitle:
       "Nuestro equipo está disponible de lunes a sábado de 8am a 7pm. Responderemos tu mensaje en menos de 24 horas.",
     info: {
       phone_label: "Teléfono",
-      phone_value: "1(786) 304-5882",
+      phone_value: "+1 (305) 555-0148",
       whatsapp_label: "WhatsApp",
       whatsapp_value: "Enviar mensaje",
       address_label: "Dirección",
-      address_value: "142 NW 37th Street, Miami 33127",
+      address_value: "Miami, FL — Atención con cita previa",
     },
     form: {
       title: "Solicita tu cotización gratis",
@@ -299,14 +299,14 @@ const es = {
       message_placeholder:
         "Cuéntanos sobre tu mudanza: dirección de origen y destino, fecha aproximada, número de habitaciones...",
       submit: "Enviar solicitud",
-      disclaimer: "Te responderemos en menos de 24 horas. Sin spam, sin compromiso.",
+      disclaimer: "Formulario de demostración: no se transmite ni almacena información.",
     },
   },
 
   cta: {
     title: "¿Listo para empezar?",
     subtitle:
-      "Únete a las más de 500 familias en Miami que ya confiaron en Valvic para su mudanza. Cotización gratis y sin compromiso.",
+      "Planifica tu próxima mudanza con un equipo atento, opciones flexibles y una cotización clara, gratis y sin compromiso.",
     see_services: "Ver servicios",
     free_quote: "Cotización gratis →",
   },

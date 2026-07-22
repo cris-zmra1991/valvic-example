@@ -1,7 +1,9 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 import { useLanguage } from "../i18n/LanguageContext";
+import { useReveal } from "../hooks/useReveal";
+import { contactInfo } from "../contactInfo";
 
 const faqIcons = [
   <path key="f1" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />,
@@ -15,28 +17,8 @@ const faqIcons = [
 export default function FAQ() {
   const { t } = useLanguage();
   const [openIndex, setOpenIndex] = useState<number | null>(null);
-  const sectionRef = useRef<HTMLElement>(null);
+  const sectionRef = useReveal<HTMLElement>();
   const f = t.faq;
-
-  // Reset open accordion when language changes
-  useEffect(() => { setOpenIndex(null); }, [t]);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("section-visible");
-            entry.target.classList.remove("section-hidden");
-          }
-        });
-      },
-      { threshold: 0.1 }
-    );
-    const els = sectionRef.current?.querySelectorAll(".reveal");
-    els?.forEach((el) => observer.observe(el));
-    return () => observer.disconnect();
-  }, []);
 
   return (
     <section ref={sectionRef} className="py-24 bg-white">
@@ -80,7 +62,7 @@ export default function FAQ() {
           <div className="inline-flex flex-col items-center gap-4 bg-[#eff6ff] rounded-2xl px-10 py-8">
             <p className="text-slate-700 font-semibold">{f.still_questions}</p>
             <div className="flex flex-wrap gap-3 justify-center">
-              <a href="tel:+17863045882"
+              <a href={contactInfo.phoneHref}
                 className="flex items-center gap-2 px-5 py-2.5 rounded-full border border-[#3b6fd4] text-[#3b6fd4] text-sm font-semibold hover:bg-[#3b6fd4] hover:text-white transition-colors duration-200"
               >
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -88,7 +70,7 @@ export default function FAQ() {
                 </svg>
                 {f.call}
               </a>
-              <a href="https://wa.me/17863045882"
+              <a href={contactInfo.whatsappHref}
                 className="flex items-center gap-2 px-5 py-2.5 rounded-full bg-green-500 text-white text-sm font-semibold hover:bg-green-600 transition-colors duration-200"
               >
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">

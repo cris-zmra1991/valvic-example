@@ -1,9 +1,9 @@
 "use client";
 
-import { useEffect, useRef } from "react";
 import { useLanguage } from "../i18n/LanguageContext";
+import { useReveal } from "../hooks/useReveal";
 
-const CheckIcon = ({ filled, popular }: { filled: boolean; popular: boolean }) => (
+const CheckIcon = ({ filled }: { filled: boolean }) => (
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"
     className={`flex-shrink-0 ${filled ? "text-[#3b6fd4]" : "text-slate-300"}`}
   >
@@ -17,25 +17,8 @@ const CheckIcon = ({ filled, popular }: { filled: boolean; popular: boolean }) =
 
 export default function Pricing() {
   const { t } = useLanguage();
-  const sectionRef = useRef<HTMLElement>(null);
+  const sectionRef = useReveal<HTMLElement>();
   const p = t.pricing;
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("section-visible");
-            entry.target.classList.remove("section-hidden");
-          }
-        });
-      },
-      { threshold: 0.1 }
-    );
-    const els = sectionRef.current?.querySelectorAll(".reveal");
-    els?.forEach((el) => observer.observe(el));
-    return () => observer.disconnect();
-  }, []);
 
   return (
     <section id="precios" ref={sectionRef} className="py-24 relative overflow-hidden"
@@ -94,7 +77,7 @@ export default function Pricing() {
               <ul className="flex flex-col gap-3">
                 {plan.features.map((f) => (
                   <li key={f.text} className="flex items-start gap-3">
-                    <CheckIcon filled={f.included} popular={plan.popular} />
+                    <CheckIcon filled={f.included} />
                     <span className={`text-sm ${
                       f.included
                         ? plan.popular ? "text-slate-700" : "text-white"

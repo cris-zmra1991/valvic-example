@@ -29,6 +29,12 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Skip layout and paint work for sections until they approach the viewport. */
+main > section:not(:first-child) {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 800px;
+}
+
 /* Custom scrollbar */
 ::-webkit-scrollbar {
   width: 6px;
@@ -183,4 +189,14 @@ html {
 .pricing-popular {
   background: linear-gradient(135deg, #3b6fd4 0%, #1e3a8a 100%);
   transform: scale(1.05);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .section-hidden { opacity: 1; transform: none; }
 }

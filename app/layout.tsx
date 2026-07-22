@@ -9,17 +9,23 @@ const geist = Geist({
 });
 
 export const metadata: Metadata = {
-  title: "Valvic Moving & Services | Mudanzas en Miami",
+  title: "Fast Moving | Professional Movers in Miami",
   description:
-    "Servicio profesional de mudanzas en Miami. Personal calificado, precios transparentes y soluciones completas de transporte.",
-  keywords: "mudanzas miami, moving services, servicio de mudanza, transporte miami",
+    "Reliable moving services in Miami with careful crews, transparent pricing, and flexible options for every move.",
+  keywords: ["Miami movers", "moving services Miami", "local moving company", "mudanzas Miami"],
+  openGraph: {
+    title: "Fast Moving | Professional Movers in Miami",
+    description: "Reliable local moving services with careful crews, clear pricing, and flexible options.",
+    locale: "en_US",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="es" className={`${geist.variable} h-full antialiased`}>
+    <html lang="en" className={`${geist.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col">
         <LanguageProvider>{children}</LanguageProvider>
       </body>

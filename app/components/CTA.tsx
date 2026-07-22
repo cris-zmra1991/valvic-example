@@ -1,28 +1,11 @@
 "use client";
 
-import { useEffect, useRef } from "react";
 import { useLanguage } from "../i18n/LanguageContext";
+import { useReveal } from "../hooks/useReveal";
 
 export default function CTA() {
   const { t } = useLanguage();
-  const sectionRef = useRef<HTMLElement>(null);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("section-visible");
-            entry.target.classList.remove("section-hidden");
-          }
-        });
-      },
-      { threshold: 0.2 }
-    );
-    const els = sectionRef.current?.querySelectorAll(".reveal");
-    els?.forEach((el) => observer.observe(el));
-    return () => observer.disconnect();
-  }, []);
+  const sectionRef = useReveal<HTMLElement>(0.2);
 
   return (
     <section ref={sectionRef} className="py-20 bg-[#eff6ff] border-t border-blue-100">
